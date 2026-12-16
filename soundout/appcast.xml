@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>SoundOut</title>
+    <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/soundout/appcast.xml</link>
+    <item>
+      <title>SoundOut 2.2.0</title>
+      <pubDate>Wed, 16 Dec 2026 21:14:25 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Window of 1560 x 720 in every skin, resize always proportional, the window opens where you left it, and automatic updates.</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/soundout-2.2.0-12/SoundOut-2.2.0-12.zip" type="application/octet-stream" sparkle:edSignature="UN2MvW6P0/kBW5MHoiv30sCqbV0z01C+O5heZGd5XzOUWMX3yogcJJAnarjfO47X6PwDGdp5kNZv08y5rWXqDA==" length="4434411" />
+    </item>
+  </channel>
+</rss>
