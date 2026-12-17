@@ -4,13 +4,13 @@
     <title>SoundOut</title>
     <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/soundout/appcast.xml</link>
     <item>
-      <title>SoundOut 2.2.0</title>
-      <pubDate>Wed, 16 Dec 2026 21:14:25 +0000</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <title>SoundOut 2.2.1</title>
+      <pubDate>Thu, 17 Dec 2026 00:21:04 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Window of 1560 x 720 in every skin, resize always proportional, the window opens where you left it, and automatic updates.</p>]]></description>
-      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/soundout-2.2.0-12/SoundOut-2.2.0-12.zip" type="application/octet-stream" sparkle:edSignature="UN2MvW6P0/kBW5MHoiv30sCqbV0z01C+O5heZGd5XzOUWMX3yogcJJAnarjfO47X6PwDGdp5kNZv08y5rWXqDA==" length="4434411" />
+      <description><![CDATA[<p>The live spectrum has a soft green fill and a line from green to red on the highest peaks.</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/soundout-2.2.1-13/SoundOut-2.2.1-13.zip" type="application/octet-stream" sparkle:edSignature="2Yo7VYEj4zaVIeaot33j4oKyZdCMowExFxZ+gJDSSm3Mg+zxn0vn3iMGDajKiFGdrCFcXpe0rGlTJWjkQULeDg==" length="4434754" />
     </item>
   </channel>
 </rss>
