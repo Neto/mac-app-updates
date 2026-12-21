@@ -4,13 +4,13 @@
     <title>Grabb</title>
     <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/grabb/appcast.xml</link>
     <item>
-      <title>Grabb 1.10.4</title>
-      <pubDate>Mon, 21 Dec 2026 02:53:02 +0000</pubDate>
-      <sparkle:version>31</sparkle:version>
-      <sparkle:shortVersionString>1.10.4</sparkle:shortVersionString>
+      <title>Grabb 1.10.5</title>
+      <pubDate>Mon, 21 Dec 2026 05:26:59 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.10.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Grabb 1.10.4</p>]]></description>
-      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/grabb-1.10.4-31/Grabb-1.10.4-31.zip" type="application/octet-stream" sparkle:edSignature="S9Wj84i7HiSO+9/JDvaqc46Cfg1L2e9QPkz0MLehRZuq9VMQy2g+UBUbSKkGLNNZWyNk8KP7a/gYXrvpFd//Aw==" length="85545155" />
+      <description><![CDATA[<p>Grabb 1.10.5</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/grabb-1.10.5-33/Grabb-1.10.5-33.zip" type="application/octet-stream" sparkle:edSignature="MaIQ0ST2os8eoAQzTlWsYQmT1DykqVduqCyQ/P/CIaSDTSjWN6FqfEV9pFHmFU9LU3FEI/EElmBz2jawx/ieDw==" length="85545128" />
     </item>
   </channel>
 </rss>
