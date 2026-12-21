@@ -4,13 +4,13 @@
     <title>SoundOut</title>
     <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/soundout/appcast.xml</link>
     <item>
-      <title>SoundOut 2.2.2</title>
-      <pubDate>Thu, 17 Dec 2026 00:38:14 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
+      <title>SoundOut 2.3.0</title>
+      <pubDate>Mon, 21 Dec 2026 02:16:05 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>App Volumes now uses the skin of the Equalizer. The live spectrum is red at its highest peaks, with a green fill.</p>]]></description>
-      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/soundout-2.2.2-14/SoundOut-2.2.2-14.zip" type="application/octet-stream" sparkle:edSignature="acD2m7pF8pH1YDTNTP9dBsBQJlUlBtv5fafqktxoDiRqELO/bisCh+LLIToSDWr/ELkAmVGZAh4/m6+M4mA0DQ==" length="4452628" />
+      <description><![CDATA[<p>SoundOut 2.3.0</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/soundout-2.3.0-17/SoundOut-2.3.0-17.zip" type="application/octet-stream" sparkle:edSignature="K2XV36bYGEjN3jq4LXkPjKVK1Q9HWPmda8oXzMu35AdX8mCMtPiWYeL9DNO2tLprOW6PzwNCO9X7hSnDpbSmDg==" length="2311201" />
     </item>
   </channel>
 </rss>
