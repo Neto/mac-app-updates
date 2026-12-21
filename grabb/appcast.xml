@@ -4,13 +4,13 @@
     <title>Grabb</title>
     <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/grabb/appcast.xml</link>
     <item>
-      <title>Grabb 1.10.3</title>
-      <pubDate>Wed, 16 Dec 2026 23:54:10 +0000</pubDate>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>1.10.3</sparkle:shortVersionString>
+      <title>Grabb 1.10.4</title>
+      <pubDate>Mon, 21 Dec 2026 02:53:02 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.10.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>YouTube downloads work again: Grabb has the newest yt-dlp.</p>]]></description>
-      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/grabb-1.10.3-25/Grabb-1.10.3-25.zip" type="application/octet-stream" sparkle:edSignature="MLXznzOhq1PjVu8jFN4+uz9shLMvFt0ak3EMz51Exrv62R/EDwpc7OCflgudZ7Rd8gYLzY3U7ImDhBMD9FiuCA==" length="85552118" />
+      <description><![CDATA[<p>Grabb 1.10.4</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/grabb-1.10.4-31/Grabb-1.10.4-31.zip" type="application/octet-stream" sparkle:edSignature="S9Wj84i7HiSO+9/JDvaqc46Cfg1L2e9QPkz0MLehRZuq9VMQy2g+UBUbSKkGLNNZWyNk8KP7a/gYXrvpFd//Aw==" length="85545155" />
     </item>
   </channel>
 </rss>
