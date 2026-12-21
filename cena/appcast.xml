@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Cena</title>
+    <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/cena/appcast.xml</link>
+    <item>
+      <title>Cena 1.2.0</title>
+      <pubDate>Mon, 21 Dec 2026 03:41:15 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Soft interface with Sun and Moon, and automatic updates.</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/cena-1.2.0-8/Cena-1.2.0-8.zip" type="application/octet-stream" sparkle:edSignature="CgB7WZdFtcNQAiRCukbfwyu5nVRQf9/gP133w/BKg23mDj3bXqoVmnWV/3esCCzAphJH6jgszZ+5oa6rvP0+AQ==" length="2356887" />
+    </item>
+  </channel>
+</rss>
