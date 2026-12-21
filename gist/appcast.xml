@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Gist</title>
+    <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/gist/appcast.xml</link>
+    <item>
+      <title>Gist 1.3.0</title>
+      <pubDate>Mon, 21 Dec 2026 01:34:23 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New soft look with Sun and Moon modes. Automatic updates.</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/gist-1.3.0-6/Gist-1.3.0-6.zip" type="application/octet-stream" sparkle:edSignature="6qIax6KKuazh1HKVF0TdVHXZf4jqjncdXkG5h+RDvWi2uqJmcEDQshFz2aGUEFiOGO6af8WATifyj5hVkr1SBw==" length="1970030" />
+    </item>
+  </channel>
+</rss>
