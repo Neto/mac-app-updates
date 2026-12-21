@@ -4,13 +4,13 @@
     <title>STLFix</title>
     <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/stlfix/appcast.xml</link>
     <item>
-      <title>STLFix 1.4</title>
-      <pubDate>Mon, 21 Dec 2026 03:05:40 +0000</pubDate>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <title>STLFix 1.4.1</title>
+      <pubDate>Mon, 21 Dec 2026 05:31:47 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Fins (beta): breakaway support fins with teeth, an interface layer, cross ribs and a settings page.</p>]]></description>
-      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/stlfix-1.4-24/STLFix-1.4-24.zip" type="application/octet-stream" sparkle:edSignature="BoNPUMoC7GHiUwLCrtonCUHmRHxDfofaQuHFQ0Y+ymI8UcEt5mnzEat9jOhdcbUqmbWC4NhmtyM8gk9dlBNSBA==" length="2554293" />
+      <description><![CDATA[<p>STLFix 1.4.1</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/stlfix-1.4.1-26/STLFix-1.4.1-26.zip" type="application/octet-stream" sparkle:edSignature="mszfjp7crnz1yvHbe6e5v5NlMpYSuEgR3ptsL2UxnPpG1SP8K9DdtrUfSIh2+oyMfV2pgrg/nq7zF+Hux8AoAg==" length="2554269" />
     </item>
   </channel>
 </rss>
