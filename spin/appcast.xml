@@ -4,13 +4,20 @@
     <title>Spin</title>
     <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/spin/appcast.xml</link>
     <item>
-      <title>Spin 1.9.12</title>
-      <pubDate>Mon, 21 Dec 2026 05:27:22 +0000</pubDate>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>1.9.12</sparkle:shortVersionString>
+      <title>Spin 1.9.13</title>
+      <pubDate>Wed, 23 Dec 2026 02:28:01 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.9.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>When the spiral closes, the ring goes back to its place near the edge of the screen.</p>]]></description>
-      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/spin-1.9.12-22/Spin-1.9.12-22.zip" type="application/octet-stream" sparkle:edSignature="FEuaKr9JHNvFH6F6CnLnmN7Of2To3a8jA58Q5MLcCqB40i21d9njhhQNKf7YL6TA0cpG4BmgQUqCKCpjJzwtAg==" length="2242562" />
+      <description><![CDATA[<p>What's new in Spin 1.9.13<br>
+<br>
+• Drag apps, files and folders onto the ring or the open spiral to add them.<br>
+• Drop them on a Spin in the Settings sidebar too.<br>
+• From the Finder sidebar: hold Command (⌘) while you drag.<br>
+• Apps, files and disks now show a small name inside the icon.<br>
+• Drag an item out of the spiral to remove it. The file stays on your Mac.<br>
+• The item you drag stays visible above all windows.<br></p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/spin-1.9.13-23/Spin-1.9.13-23.zip" type="application/octet-stream" sparkle:edSignature="0TUUqsdl63m16HTljR6Szh7xQyEVBzSr37XOEABS3iZ0tIJgiMKXW2dAeycMw4OS7TqsnOIV/hc+BtUHQh9JCA==" length="2263236" />
     </item>
   </channel>
 </rss>
