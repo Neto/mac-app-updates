@@ -4,13 +4,13 @@
     <title>Vidro</title>
     <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/vidro/appcast.xml</link>
     <item>
-      <title>Vidro 1.0.1</title>
-      <pubDate>Fri, 01 Jan 2027 05:00:35 +0000</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Vidro 1.0.2</title>
+      <pubDate>Fri, 01 Jan 2027 05:29:53 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Vidro now installs updates by itself.</p>]]></description>
-      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/vidro-1.0.1-5/Vidro-1.0.1-5.zip" type="application/octet-stream" sparkle:edSignature="TTQCQ+F/Ea5PExuIXosOrlKv0TeI54AEtxJuviM0qpX8WG5rmyi20O/6zB+GfbL+sxU+HmWC/g3DuPJIwO3DDA==" length="1995543" />
+      <description><![CDATA[<p>Much less pointer delay with more than one display.</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/vidro-1.0.2-6/Vidro-1.0.2-6.zip" type="application/octet-stream" sparkle:edSignature="8qt0jf9hJA+GokLCIWW23hbGpvYopHXgz/ABy/is7JBxeCUGz3n2eoQMW3akV2+SXojxK9h4JZHtksrK87TOBA==" length="1996790" />
     </item>
   </channel>
 </rss>
