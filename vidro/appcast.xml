@@ -4,13 +4,13 @@
     <title>Vidro</title>
     <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/vidro/appcast.xml</link>
     <item>
-      <title>Vidro 1.0.2</title>
-      <pubDate>Fri, 01 Jan 2027 05:29:53 +0000</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>Vidro 1.0.3</title>
+      <pubDate>Fri, 01 Jan 2027 05:41:29 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Much less pointer delay with more than one display.</p>]]></description>
-      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/vidro-1.0.2-6/Vidro-1.0.2-6.zip" type="application/octet-stream" sparkle:edSignature="8qt0jf9hJA+GokLCIWW23hbGpvYopHXgz/ABy/is7JBxeCUGz3n2eoQMW3akV2+SXojxK9h4JZHtksrK87TOBA==" length="1996790" />
+      <description><![CDATA[<p>A steadier pointer that no longer trembles.</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/vidro-1.0.3-7/Vidro-1.0.3-7.zip" type="application/octet-stream" sparkle:edSignature="kRr8AQ7OhoQkezSz9s/pgW4c8fq6ZBYueTcDtRgow0HWeCc0rlFcA65S1tWBsVjjERuPniALYLS4xomPKpcqCQ==" length="1998381" />
     </item>
   </channel>
 </rss>
