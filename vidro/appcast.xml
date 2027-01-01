@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Vidro</title>
+    <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/vidro/appcast.xml</link>
+    <item>
+      <title>Vidro 1.0.0</title>
+      <pubDate>Fri, 01 Jan 2027 03:02:46 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First release.</p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/vidro-1.0.0-4/Vidro-1.0.0-4.zip" type="application/octet-stream" sparkle:edSignature="nzGXO7WT8iO/WrewrXjiibNLU8XavLVGftL4zcCiPlFPn18puv3gWrsVLHxq+aoEA/XV4KSHcTVHQ3iMHRSBAw==" length="1993441" />
+    </item>
+  </channel>
+</rss>
