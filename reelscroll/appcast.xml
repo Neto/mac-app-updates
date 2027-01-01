@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>ReelScroll</title>
+    <link>https://raw.githubusercontent.com/Neto/mac-app-updates/main/reelscroll/appcast.xml</link>
+    <item>
+      <title>ReelScroll 1.0.5</title>
+      <pubDate>Fri, 01 Jan 2027 05:04:14 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>What's new in ReelScroll 1.0.5<br>
+<br>
+• ReelScroll now updates itself. It looks for a new version once a day.<br>
+• New menu item: Check for Updates.<br></p>]]></description>
+      <enclosure url="https://github.com/Neto/mac-app-updates/releases/download/reelscroll-1.0.5-8/ReelScroll-1.0.5-8.zip" type="application/octet-stream" sparkle:edSignature="16oFpjdy2x7ZoC1cZLga9HC71++9mQz4aRrNU0TNbpY4l3gNwCaSuErSzfx/PIKqY6E7t+zO8sI3Rpm5Q3cGBg==" length="1991669" />
+    </item>
+  </channel>
+</rss>
